@@ -1,0 +1,23 @@
+tempo 120
+
+instrument piano
+play C4 1
+play E4 1
+chord C4 E4 G4 2
+rest 1
+
+instrument electric guitar (clean)
+loop {
+reps: 2
+play A3 0.5
+play C4 0.5
+}
+
+loop {
+reps: 4
+kick 0.5
+hihat 0.25
+hihat 0.25
+snare 0.5
+hihat 0.5
+}
