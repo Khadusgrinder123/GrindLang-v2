@@ -1,4 +1,5 @@
-# GrindLang-v2
+# GrindLang v2 🎵
+
 GrindLang is a tiny programming language for writing music. You write a simple `.grind` file with notes, chords, drums and loops, and GrindLang turns it into a **MIDI** file (and optionally a **WAV** file).
 
 > **v2** is a clean rewrite of the original GrindLang. The first version got too messy, so this one is rebuilt from scratch with a proper structure: Input → Lexer → Parser → MIDI output.
@@ -55,7 +56,7 @@ Run it, give the output a name, and you get a `.mid` file you can open in any MI
 You need **Python 3.10+** (developed on 3.12).
 
 ```bash
-git clone https://github.com/<your-username>/GrindLang-v2.git
+git clone https://github.com/Khadusgrinder123/GrindLang-v2.git
 cd GrindLang-v2
 pip install midiutil midi2audio
 ```
