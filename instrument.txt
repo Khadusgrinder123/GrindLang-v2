@@ -1,0 +1,203 @@
+GRINDLANG v2 - INSTRUMENT NAMES
+============================================================
+
+IMPORTANT: The instrument name must be written EXACTLY as shown below.
+
+  - Use lowercase only ("Violin" or "VIOLIN" will NOT work)
+  - Keep the spaces, brackets and hyphens exactly as written
+    e.g. "electric guitar (clean)", "honky-tonk piano", "lead 8 (bass + lead)"
+  - Do not add extra words or change the spelling
+  - A wrong name stops the program with an error (instrument not found)
+
+Usage:
+  instrument violin
+  instrument electric guitar (clean)
+
+============================================================
+
+PIANO
+-----
+  acoustic grand piano
+  bright acoustic piano
+  electric grand piano
+  honky-tonk piano
+  electric piano 1
+  electric piano 2
+  harpsichord
+  clavi
+
+CHROMATIC PERCUSSION
+--------------------
+  celesta
+  glockenspiel
+  music box
+  vibraphone
+  marimba
+  xylophone
+  tubular bells
+  dulcimer
+
+ORGAN
+-----
+  drawbar organ
+  percussive organ
+  rock organ
+  church organ
+  reed organ
+  accordion
+  harmonica
+  tango accordion
+
+GUITAR
+------
+  acoustic guitar (nylon)
+  acoustic guitar (steel)
+  electric guitar (jazz)
+  electric guitar (clean)
+  electric guitar (muted)
+  overdriven guitar
+  distortion guitar
+  guitar harmonics
+
+BASS
+----
+  acoustic bass
+  electric bass (finger)
+  electric bass (pick)
+  fretless bass
+  slap bass 1
+  slap bass 2
+  synth bass 1
+  synth bass 2
+
+STRINGS
+-------
+  violin
+  viola
+  cello
+  contrabass
+  tremolo strings
+  pizzicato strings
+  orchestral harp
+  timpani
+
+ENSEMBLE
+--------
+  string ensemble 1
+  string ensemble 2
+  synthstrings 1
+  synthstrings 2
+  choir aahs
+  voice oohs
+  synth voice
+  orchestra hit
+
+BRASS
+-----
+  trumpet
+  trombone
+  tuba
+  muted trumpet
+  french horn
+  brass section
+  synthbrass 1
+  synthbrass 2
+
+REED
+----
+  soprano sax
+  alto sax
+  tenor sax
+  baritone sax
+  oboe
+  english horn
+  bassoon
+  clarinet
+
+PIPE
+----
+  piccolo
+  flute
+  recorder
+  pan flute
+  blown bottle
+  shakuhachi
+  whistle
+  ocarina
+
+SYNTH LEAD
+----------
+  lead 1 (square)
+  lead 2 (sawtooth)
+  lead 3 (calliope)
+  lead 4 (chiff)
+  lead 5 (charang)
+  lead 6 (voice)
+  lead 7 (fifths)
+  lead 8 (bass + lead)
+
+SYNTH PAD
+---------
+  pad 1 (new age)
+  pad 2 (warm)
+  pad 3 (polysynth)
+  pad 4 (choir)
+  pad 5 (bowed)
+  pad 6 (metallic)
+  pad 7 (halo)
+  pad 8 (sweep)
+
+SYNTH EFFECTS
+-------------
+  fx 1 (rain)
+  fx 2 (soundtrack)
+  fx 3 (crystal)
+  fx 4 (atmosphere)
+  fx 5 (brightness)
+  fx 6 (goblins)
+  fx 7 (echoes)
+  fx 8 (sci-fi)
+
+ETHNIC
+------
+  sitar
+  banjo
+  shamisen
+  koto
+  kalimba
+  bagpipe
+  fiddle
+  shanai
+
+PERCUSSIVE
+----------
+  tinkle bell
+  agogo
+  steel drums
+  woodblock
+  taiko drum
+  melodic tom
+  synth drum
+  reverse cymbal
+
+SOUND EFFECTS
+-------------
+  guitar fret noise
+  breath noise
+  seashore
+  bird tweet
+  telephone ring
+  helicopter
+  applause
+  gunshot
+
+SHORTCUTS
+---------
+  piano
+  guitar
+  bass
+  strings
+  synth
+
+Shortcut meanings: piano = acoustic grand piano, guitar = acoustic guitar (steel),
+bass = electric bass (finger), strings = string ensemble 1, synth = lead 2 (sawtooth)
