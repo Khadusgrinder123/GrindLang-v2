@@ -69,7 +69,7 @@ To convert to `.wav` you also need:
    - Windows: download from the [FluidSynth releases](https://github.com/FluidSynth/fluidsynth/releases) and add it to PATH
    - macOS: `brew install fluid-synth`
    - Linux: `sudo apt install fluidsynth`
-2. A General MIDI soundfont named **`FluidR3_GM.sf2`** placed in the folder you run GrindLang from (`main_code/`)
+2. A General MIDI soundfont named **`FluidR3_GM.sf2`** placed in the folder you run GrindLang from (the project folder)
 
 If you skip this, just answer `No` when GrindLang asks about `.wav` and you'll still get your `.mid` file.
 
@@ -78,7 +78,6 @@ If you skip this, just answer `No` when GrindLang asks about `.wav` and you'll s
 ## Usage
 
 ```bash
-cd main_code
 python Parser.py
 ```
 
@@ -90,7 +89,7 @@ Then:
 
 Your file is saved in the current folder as `<name>.mid` (and `<name>.wav` if you chose it).
 
-Try it with the included examples: `main_code/test.grind` and `main_code/good.grind`.
+Try it with the included example: `test.grind` (its results are in `test.mid` and `test.wav`).
 
 ---
 
@@ -124,7 +123,7 @@ Notes are case-sensitive and written with sharps (`#`) only.
 
 ### Instruments
 
-Use any name from [`main_code/ILUT.py`](main_code/ILUT.py), e.g.:
+Use any name from [`instrument.txt`](instrument.txt). It must be written **exactly** as listed (lowercase, same spaces and brackets), e.g.:
 
 ```
 instrument violin
@@ -179,16 +178,16 @@ Notes first, then the duration of the whole chord.
 
 ```
 GrindLang-v2/
-├── main_code/
-│   ├── Input.py      # file input + output name
-│   ├── Lexer.py      # tokenizer
-│   ├── KLUT.py       # keyword / note lookup table
-│   ├── ILUT.py       # instrument lookup table (General MIDI)
-│   ├── Parser.py     # parser + MIDI generation (run this one)
-│   ├── test.grind    # example song
-│   └── good.grind    # small example
-├── extra_details/    # notes, plans and syntax references
-└── requirements.txt
+├── Input.py          # file input + output name
+├── Lexer.py          # tokenizer
+├── KLUT.py           # keyword / note lookup table
+├── ILUT.py           # instrument lookup table (General MIDI)
+├── Parser.py         # parser + MIDI generation (run this one)
+├── instrument.txt    # list of all valid instrument names
+├── test.grind        # example song
+├── test.mid          # example output (MIDI)
+├── test.wav          # example output (WAV)
+└── README.md
 ```
 
 ---
